@@ -1,0 +1,107 @@
+==================================================
+THE 2027 LOCK-IN
+PHOTOGRAPHY AND IMAGE CREDITS
+==================================================
+
+Student: Jada Rivera
+Course: COP 3835 - Designing Web Pages
+Date: December 5, 2026
+Project: Final Website Project
+
+==================================================
+HOMEPAGE PHOTOGRAPHY
+==================================================
+
+Image 01
+Filename: hero.jpg
+Photographer: Elena Golovchenko
+Website: Pexels
+Original Source URL: https://www.pexels.com/photo/a-lamp-on-a-computer-desk-10922370/
+License: Pexels License
+
+Image 02
+Filename: discipline.jpg
+Photographer: Letícia Alvares 
+Website: Pexels
+Original Source URL: https://www.pexels.com/photo/close-up-of-woman-writing-in-notebook-37323037/
+License: Pexels License
+
+Image 03
+Filename: career.jpg
+Photographer: Brooke Cagle
+Website: Unsplash
+Original Source URL: https://unsplash.com/photos/woman-looking-sideways-while-holding-black-laptop-computer-_ihwcvahzRk
+License: Unsplash License
+
+Image 04
+Filename: finance.jpg
+Photographer: Kelly Sikkema
+Website: Unsplash
+Original Source URL: https://unsplash.com/photos/person-reviewing-documents-with-calculator-and-laptop-0oZpRxG5Hkk
+License: Unsplash License
+
+Image 05
+Filename: wellness.jpg
+Photographer: Elina Fairytale
+Website: Pexels
+Original Source URL: https://www.pexels.com/photo/woman-practicing-yoga-3822648/
+License: Pexels License
+
+==================================================
+HABITS AND DISCIPLINE PHOTOGRAPHY
+==================================================
+
+Image 06
+Filename: morning-routine.jpg
+Photographer: the5th
+Website:Unsplash
+Original Source URL: https://unsplash.com/photos/person-holding-blue-ceramic-mug-and-white-magazine-jkDLNDGougw
+License: Unsplash License
+
+==================================================
+CAREER AND EDUCATION PHOTOGRAPHY
+==================================================
+
+Image 07
+Filename: academic-growth.jpg
+Photographer: Tima Miroshnichenko
+Website: Pexels
+Original Source URL: https://www.pexels.com/photo/a-man-reading-a-book-in-a-library-6550123/
+License: Pexels License
+
+==================================================
+FINANCIAL GROWTH PHOTOGRAPHY
+==================================================
+
+Image 08
+Filename: wealth-building.jpg
+Photographer: DAVE GARCIA
+Website: Pexels
+Original Source URL: https://www.pexels.com/photo/financial-investment-and-travel-essentials-33785779/
+License: Pexels License
+
+==================================================
+HEALTH AND WELLNESS PHOTOGRAPHY
+==================================================
+
+Image 09
+Filename: fitness.jpg
+Photographer: Firman Marek_Brew
+Website: Pexels
+Original Source URL: https://www.pexels.com/photo/woman-exercising-on-treadmill-in-modern-gym-40006615/
+License: Pexels License
+
+==================================================
+CONTACT AND REFLECTION PHOTOGRAPHY
+==================================================
+
+Image 10
+Filename: reflection.jpg
+Photographer: Spruce
+Website: Unsplash 
+Original Source URL: https://unsplash.com/photos/winding-stone-path-and-stream-in-a-lush-green-park-0d6zyOOykeM
+License: Unsplash License
+
+==================================================
+END OF IMAGE CREDITS
+==================================================
